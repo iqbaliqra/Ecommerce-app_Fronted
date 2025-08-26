@@ -1,0 +1,10 @@
+/* Tailwind v4 single import */
+@import "tailwindcss";
+
+/* (optional) Import individual layers if needed */
+@import "tailwindcss/preflight";  /* replaces @tailwind base */
+@import "tailwindcss/utilities";  /* replaces @tailwind utilities */
+
+body{
+    overflow-x: hidden;
+}
